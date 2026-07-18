@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Gabriella Garba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="index.html" class="brand"><span class="dot"></span> Gabriella<span style="color:var(--mist)">.dev</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰ menu</button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">~/home</a>
+      <a href="about.html">~/about</a>
+      <a href="projects.html" aria-current="page">~/projects</a>
+      <a href="planner.html">~/planner</a>
+      <a href="contact.html">~/contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section style="padding-top:48px;">
+    <div class="wrap">
+      <span class="eyebrow">Projects</span>
+      <h1>A few things I've built.</h1>
+      <p style="max-width:60ch; color:var(--mist);">
+        Three projects from coursework and personal practice — each with a
+        short write-up, the stack behind it, and a link (live or simulated).
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid-3">
+
+      <article class="card project-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"> alt="Screenshot mockup of a budgeting web app dashboard">
+        <span class="path-label">~/projects/01</span>
+        <h3>Campus Budget Tracker</h3>
+        <p style="color:var(--mist);">
+          A single-page app for logging student expenses by category, with a
+          running balance and a simple bar chart built from scratch in
+          vanilla JavaScript. Built to help first-years manage allowance
+          spending across a semester.
+        </p>
+        <ul class="stack-list">
+          <li>HTML5</li><li>CSS Grid</li><li>JavaScript</li><li>localStorage</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/">GitHub repo →</a>
+          <a href="#" onclick="return false;">Live demo (simulated)</a>
+        </div>
+      </article>
+
+      <article class="card project-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop"> alt="Screenshot mockup of a recipe search interface">
+        <span class="path-label">~/projects/02</span>
+        <h3>Naija Recipe Finder</h3>
+        <p style="color:var(--mist);">
+          A recipe lookup tool that filters a local JSON dataset of Nigerian
+          dishes by ingredient and cook time. Focused on practising array
+          methods (filter, map, sort) and building an accessible, keyboard
+          friendly results list.
+        </p>
+        <ul class="stack-list">
+          <li>JavaScript (ES6)</li><li>Flexbox</li><li>JSON</li><li>Fetch API</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/">GitHub repo →</a>
+          <a href="#" onclick="return false;">Live demo (simulated)</a>
+        </div>
+      </article>
+
+      <article class="card project-card">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop"> alt="Screenshot mockup of this student portfolio site's planner page">
+        <span class="path-label">~/projects/03</span>
+        <h3>This Portfolio &amp; Planner</h3>
+        <p style="color:var(--mist);">
+          The site you're looking at right now — the COS 106 term project
+          itself. A responsive, multi-page portfolio with a fully
+          interactive academic planner (add / complete / delete tasks) and
+          a validated contact form, all in plain HTML, CSS, and JavaScript.
+        </p>
+        <ul class="stack-list">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/">GitHub repo →</a>
+          <a href="planner.html">Open the planner →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <span class="path-label">~/projects/summary</span>
+      <h2>At a glance</h2>
+      <table>
+        <thead>
+          <tr><th>Project</th><th>Role</th><th>Duration</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Campus Budget Tracker</td><td>Solo developer</td><td>2 weeks</td><td>Complete</td></tr>
+          <tr><td>Naija Recipe Finder</td><td>Solo developer</td><td>3 weeks</td><td>Complete</td></tr>
+          <tr><td>Portfolio &amp; Planner</td><td>Solo developer</td><td>Ongoing</td><td>In progress</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>&copy; <span id="current-year"></span> Amara Nwosu — built for COS 106, Miva Open University.</span>
+    <span><a href="contact.html">~/contact</a> · <a href="https://github.com/"><github class="com">
+    <garbagabriella11-hue></garbagabriella11-hue></a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

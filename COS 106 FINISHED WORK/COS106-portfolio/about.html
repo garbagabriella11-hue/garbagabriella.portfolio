@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me — Gabriella Garba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="index.html" class="brand"><span class="dot"></span> Gabriella<span style="color:var(--mist)">.dev</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰ menu</button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">~/home</a>
+      <a href="about.html" aria-current="page">~/about</a>
+      <a href="projects.html">~/projects</a>
+      <a href="planner.html">~/planner</a>
+      <a href="contact.html">~/contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section style="padding-top:48px;">
+    <div class="wrap">
+      <span class="eyebrow">About Me</span>
+      <h1>The story behind the code.</h1>
+      <p style="max-width:60ch; color:var(--mist);">
+        A quick look at where I've studied, where I'm headed, and what I'm
+        good at — plus a few things I do when I'm not staring at a screen.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid-2">
+      <div class="card">
+        <span class="path-label">~/about/education</span>
+        <h3>Educational Background</h3>
+        <ul style="padding-left:18px; list-style:disc; color:var(--ink);">
+          <li>B.Sc. Cybersecurity (in progress) — Miva Open University</li>
+          <li>Relevant coursework: Web Technologies, Data Structures, Discrete Mathematics, Database Systems</li>
+          <li>Senior Secondary Certificate — Government Girls' Secondary School, Lagos</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="path-label">~/about/goals</span>
+        <h3>Career Aspirations</h3>
+        <p>
+          I'm working toward a career in front-end and product engineering —
+          building interfaces that are fast, accessible, and genuinely
+          pleasant to use. Longer term, I'd like to lead a small product
+          team and mentor other students moving into tech from
+          non-traditional backgrounds.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <span class="path-label">~/about/skills</span>
+      <h2>Technical Skills</h2>
+      <div class="grid-2">
+        <div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.85rem;"><span>HTML &amp; CSS</span><span>90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-value="90"></div></div>
+          </div>
+          <div style="margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.85rem;"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-value="75"></div></div>
+          </div>
+          <div style="margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.85rem;"><span>Python</span><span>65%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-value="65"></div></div>
+          </div>
+        </div>
+        <div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.85rem;"><span>Git &amp; GitHub</span><span>70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-value="70"></div></div>
+          </div>
+          <div style="margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.85rem;"><span>SQL</span><span>55%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-value="55"></div></div>
+          </div>
+          <div style="margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.85rem;"><span>UI/UX Design</span><span>60%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-value="60"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="path-label">~/about/hobbies</span>
+      <h2>Hobbies &amp; Interests</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Reading</h3>
+          <p style="color:var(--mist);">Sci-fi novels and the occasional design blog — always looking for recommendations.</p>
+        </div>
+        <div class="card">
+          <h3>Chess</h3>
+          <p style="color:var(--mist);">Casual weekend games; still trying to break 1400 rating online.</p>
+        </div>
+        <div class="card">
+          <h3>Photography</h3>
+          <p style="color:var(--mist);">Street photography around Lagos, on my iPhone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>&copy; <span id="current-year"></span> Gabriella Garba </span>
+    <span><a href="contact.html">~/contact</a> · <a href="https://github.com/"><github class="com">
+    <garbagabriella11-hue></garbagabriella11-hue></a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

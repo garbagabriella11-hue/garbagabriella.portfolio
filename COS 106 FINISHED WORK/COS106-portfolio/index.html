@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriella Garba — Student Portfolio</title>
+<meta name="description" content="Academic portfolio and student management site for Gabriella Garba, B.Sc. Cybersecurity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="index.html" class="brand"><span class="dot"></span> Gabriella<span style="color:var(--mist)">.dev</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰ menu</button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html" aria-current="page">~/home</a>
+      <a href="about.html">~/about</a>
+      <a href="projects.html">~/projects</a>
+      <a href="planner.html">~/planner</a>
+      <a href="contact.html">~/contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Homepage</span>
+        <h1>Hi, I'm Gabriella —<br>I build things for the web.</h1>
+        <p style="color:var(--mist); max-width:46ch;">
+          Second-year B.Sc. Cybersecurity student at Miva Open University.
+          Welcome to my academic portfolio: a running record of my projects,
+          skills, and coursework, plus a planner I built to keep my own
+          semester on track.
+        </p>
+
+        <div class="hero-tags">
+          <span class="tag">HTML5 &amp; CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">UI/UX basics</span>
+          <span class="tag">Python</span>
+        </div>
+
+        <div class="cta-row">
+          <a href="projects.html" class="btn btn-primary">View my projects</a>
+          <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+        </div>
+
+        <div class="terminal" aria-hidden="false">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <div class="terminal-body">
+            <div><span class="prompt">amara@portfolio</span> ~ % whoami</div>
+            <div id="typed-output" style="white-space:pre-line;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-frame">
+        <img src="images/me.jpg">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="path-label">~/home/welcome</span>
+      <h2>A short welcome message</h2>
+      <p style="max-width:60ch;">
+        Thanks for stopping by. This site started as a term project for
+        <strong>COS 106 — Introduction to Web Technologies</strong>, and grew
+        into the place I keep my academic work organised: my background, the
+        projects I've shipped, and a live task planner I actually use to
+        track deadlines. Have a look around, and reach out on the
+        <a href="contact.html" style="color:var(--teal); text-decoration:underline;">contact page</a>
+        if anything here is interesting to you.
+      </p>
+
+      <div style="margin-top:28px;">
+        <span class="path-label">~/home/intro-clip</span>
+        <h3>A 30-second intro</h3>
+        <video controls preload="none" style="width:100%; max-width:640px; border-radius:10px;"
+               poster="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1000&auto=format&fit=crop">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Your browser doesn't support embedded video. You can
+          <a href="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">download the clip</a> instead.
+        </video>
+        <p style="color:var(--mist); font-size:0.85rem; margin-top:8px;">Placeholder clip — swap the &lt;source&gt; for your own recorded introduction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <span class="path-label">~/home/quick-links</span>
+      <h2>Find your way around</h2>
+      <div class="grid-3">
+        <a href="about.html" class="card">
+          <h3>About Me</h3>
+          <p style="color:var(--mist);">Background, aspirations, skills, and what I do outside class.</p>
+        </a>
+        <a href="projects.html" class="card">
+          <h3>Projects</h3>
+          <p style="color:var(--mist);">Three builds that show how I've grown as a developer.</p>
+        </a>
+        <a href="planner.html" class="card">
+          <h3>Academic Planner</h3>
+          <p style="color:var(--mist);">The interactive tool I use to manage deadlines and tasks.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>&copy; <span id="current-year"></span> Gabriella Garba — built for COS 106, Miva Open University.</span>
+    <span><a href="contact.html">~/contact</a> · <a href="https://github.com/"><github class="com">
+    <garbagabriella11-hue></garbagabriella11-hue></a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

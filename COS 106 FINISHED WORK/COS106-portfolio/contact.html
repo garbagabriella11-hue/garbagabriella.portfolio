@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Gabriella Garba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="index.html" class="brand"><span class="dot"></span> Gabriella<span style="color:var(--mist)">.dev</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰ menu</button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">~/home</a>
+      <a href="about.html">~/about</a>
+      <a href="projects.html">~/projects</a>
+      <a href="planner.html">~/planner</a>
+      <a href="contact.html" aria-current="page">~/contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section style="padding-top:48px;">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h1>Let's talk.</h1>
+      <p style="max-width:60ch; color:var(--mist);">
+        Whether it's about an internship, a collaboration, — the form below reaches me directly.
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap contact-grid">
+
+      <div>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="field-name">Full name</label>
+            <input type="text" id="field-name" name="name" placeholder="Your full name">
+            <div class="error-msg">Please enter your name.</div>
+          </div>
+
+          <div class="field">
+            <label for="field-email">Email address</label>
+            <input type="email" id="field-email" name="email" placeholder="you@example.com">
+            <div class="error-msg">Please enter a valid email address.</div>
+          </div>
+
+          <div class="field">
+            <label for="field-phone">Phone number</label>
+            <input type="tel" id="field-phone" name="phone" placeholder="Digits only, e.g. 08012345678">
+            <div class="error-msg">Phone number should contain digits only.</div>
+          </div>
+
+          <div class="field">
+            <label for="field-message">Message</label>
+            <textarea id="field-message" name="message" placeholder="What would you like to say?"></textarea>
+            <div class="error-msg">Please enter a message.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <div id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div>
+        <div class="card">
+          <span class="path-label">~/contact/details</span>
+          <h3>Other ways to reach me</h3>
+          <ul class="info-list">
+            <li><span class="k">Email</span><span>gabriellagarba@example.com</span></li>
+            <li><span class="k">Phone</span><span>+234 801 234 5678</span></li>
+            <li><span class="k">Location</span><span>Lagos, Nigeria</span></li>
+            <li><span class="k">GitHub</span><a href="https://github.com/"><github class="com">
+            <garbagabriella11-hue></garbagabriella11-hue></a></li>
+            <li><span class="k">LinkedIn</span><a href="https://linkedin.com/">linkedin.com/in/Gabriella Garba</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>&copy; <span id="current-year"></span> Gabriella Garba </span>
+    <span><a href="contact.html">~/contact</a> · <a href="https://github.com/"><github class="com">
+    <garbagabriella11-hue></garbagabriella11-hue></a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

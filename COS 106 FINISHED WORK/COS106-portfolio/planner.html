@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Planner — Gabriella Garba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="index.html" class="brand"><span class="dot"></span> Gabriella<span style="color:var(--mist)">.dev</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰ menu</button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">~/home</a>
+      <a href="about.html">~/about</a>
+      <a href="projects.html">~/projects</a>
+      <a href="planner.html" aria-current="page">~/planner</a>
+      <a href="contact.html">~/contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section style="padding-top:48px; padding-bottom:24px;">
+    <div class="wrap">
+      <span class="eyebrow">Academic Planner</span>
+      <h1>Keep the semester in view.</h1>
+      <p style="max-width:60ch; color:var(--mist);">
+        Add assignments and to-dos, mark them done as you go, and clear out
+        what's finished. Everything is saved to this browser, so your list
+        is still here next time you visit.
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="planner-shell">
+
+        <form id="task-form" class="task-form" novalidate>
+          <label for="task-title" class="visually-hidden" style="position:absolute; left:-9999px;">Task title</label>
+          <input type="text" id="task-title" placeholder="e.g. Finish CSS Grid exercise" required aria-label="Task title">
+
+          <label for="task-due" class="visually-hidden" style="position:absolute; left:-9999px;">Due date</label>
+          <input type="date" id="task-due" aria-label="Due date">
+
+          <label for="task-priority" class="visually-hidden" style="position:absolute; left:-9999px;">Priority</label>
+          <select id="task-priority" aria-label="Priority">
+            <option value="low">Low priority</option>
+            <option value="medium" selected>Medium priority</option>
+            <option value="high">High priority</option>
+          </select>
+
+          <button type="submit" class="btn btn-primary">+ Add task</button>
+        </form>
+
+        <div class="planner-meta">
+          <span><strong id="count-total">0</strong> total tasks</span>
+          <span><strong id="count-done">0</strong> completed</span>
+        </div>
+
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="done">Completed</button>
+        </div>
+
+        <div id="task-list"></div>
+        <div id="empty-state" class="empty-state" style="display:none;">No tasks in this view yet — add one above.</div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <span class="path-label">~/planner/how-it-works</span>
+      <h2>How the planner works</h2>
+      <ol style="padding-left:20px; color:var(--mist); max-width:65ch;">
+        <li>Type a task, optionally set a due date and priority, then select <em>Add task</em>.</li>
+        <li>Tick the checkbox next to a task to mark it complete — it stays in your list with a strikethrough.</li>
+        <li>Select <em>Delete</em> to remove a task permanently.</li>
+        <li>Use the <em>All / Active / Completed</em> filters to focus on what matters right now.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>&copy; <span id="current-year"></span> Gabriella Garba </span>
+    <span><a href="contact.html">~/contact</a> · <a href="https://github.com/"><github class="com">
+    <garbagabriella11 class="hue"></garbagabriella11></a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
